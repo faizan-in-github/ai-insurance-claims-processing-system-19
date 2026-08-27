@@ -1,0 +1,1 @@
+export default function FraudScoreCard(){return <div>Fraud Score</div>; }

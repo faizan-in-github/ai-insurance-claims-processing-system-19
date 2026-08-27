@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const fraudService={list:()=>apiClient.get('/fraud/claims').then(r=>r.data)};

@@ -1,0 +1,1 @@
+Azure App Service for apps, Azure SQL for DB, Blob Storage for documents.

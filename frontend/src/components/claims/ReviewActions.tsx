@@ -1,0 +1,1 @@
+export default function ReviewActions(){return <div><button>Approve</button><button>Reject</button></div>; }

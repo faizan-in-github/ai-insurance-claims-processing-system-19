@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const notificationService={list:()=>apiClient.get('/notifications').then(r=>r.data)};

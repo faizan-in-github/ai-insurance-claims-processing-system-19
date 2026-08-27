@@ -1,0 +1,1 @@
+export function formatDate(v:string){return new Date(v).toLocaleDateString();}

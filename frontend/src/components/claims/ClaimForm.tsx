@@ -1,0 +1,1 @@
+export default function ClaimForm(){return <form><input placeholder='Policy Number'/><button>Submit</button></form>; }

@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const authService={login:(p:any)=>apiClient.post('/auth/login',p).then(r=>r.data)};

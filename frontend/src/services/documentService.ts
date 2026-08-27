@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const documentService={list:(id:string)=>apiClient.get(`/claims/${id}/documents`).then(r=>r.data)};

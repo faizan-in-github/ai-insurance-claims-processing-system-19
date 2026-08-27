@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const reportService={list:()=>apiClient.get('/reports').then(r=>r.data)};

@@ -1,0 +1,1 @@
+export default function DocumentUpload(){return <input type='file' multiple />;}

@@ -1,0 +1,1 @@
+def build_document_path(filename:str)->str:return f'documents/{filename}'

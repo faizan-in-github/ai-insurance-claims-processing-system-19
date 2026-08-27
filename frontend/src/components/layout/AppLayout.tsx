@@ -1,0 +1,1 @@
+export default function AppLayout({children}:{children:any}){return <div>{children}</div>;}

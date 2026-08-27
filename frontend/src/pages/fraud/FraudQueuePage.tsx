@@ -1,0 +1,1 @@
+export default function FraudQueuePage(){return <div>Fraud Queue</div>; }

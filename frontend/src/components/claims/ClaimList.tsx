@@ -1,0 +1,1 @@
+export default function ClaimList(){return <ul><li>No claims</li></ul>; }

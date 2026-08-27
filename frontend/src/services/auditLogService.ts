@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const auditLogService={list:()=>apiClient.get('/audit-logs').then(r=>r.data)};

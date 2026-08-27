@@ -1,0 +1,1 @@
+export type Claim={id:number;claimNumber:string;policyNumber:string;status:string};

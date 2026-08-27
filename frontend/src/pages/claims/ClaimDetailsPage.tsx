@@ -1,0 +1,1 @@
+export default function ClaimDetailsPage(){return <div>Claim Details</div>; }

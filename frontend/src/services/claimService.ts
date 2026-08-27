@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const claimService={list:()=>apiClient.get('/claims').then(r=>r.data)};
